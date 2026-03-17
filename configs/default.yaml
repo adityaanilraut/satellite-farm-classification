@@ -1,0 +1,66 @@
+# Default experiment configuration
+# Override via config.py constants or command-line arguments.
+
+data:
+  raw_dir: "."                     # class folders at project root
+  metadata_csv: "data/metadata.csv"
+  features_pkl: "data/features.pkl"
+  results_dir: "experiments/results"
+
+preprocessing:
+  black_threshold: 10
+  hist_bins: 8
+  texture_kernel: 3
+  percentiles: [10, 25, 50, 75, 90]
+
+splitting:
+  n_folds: 5
+  random_seed: 42
+  group_by: "location_id"          # ensures spatial independence
+
+baselines:
+  logistic_regression:
+    C: 1.0
+    max_iter: 2000
+  random_forest:
+    n_estimators: 500
+  histgbm:
+    max_iter: 300
+    max_depth: 6
+    learning_rate: 0.05
+
+sequence_models:
+  gru:
+    hidden_dim: 64
+    num_layers: 1
+    dropout: 0.3
+    bidirectional: true
+  conv1d:
+    hidden_dim: 64
+    dropout: 0.3
+
+training:
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  epochs: 150
+  patience: 15
+  scheduler_factor: 0.5
+  scheduler_patience: 5
+
+cnn_gru:
+  img_size: 32
+  channels: [16, 32]
+  lr: 0.0005
+  epochs: 80
+  patience: 10
+  batch_size: 16
+
+experiment_order:
+  - preprocessing
+  - feature_extraction
+  - leakage_checks
+  - train_baselines
+  - train_sequence_gru
+  - train_sequence_conv1d
+  - train_cnn_gru           # only if justified by prior results

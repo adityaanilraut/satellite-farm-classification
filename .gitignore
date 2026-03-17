@@ -1,0 +1,29 @@
+# Dataset folders (large image data - keep empty via .gitkeep)
+Alfalfa/
+Almond/
+Uncultivated AG/
+
+# Cached/generated data
+data/features.pkl
+data/metadata.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.zip

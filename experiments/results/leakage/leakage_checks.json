@@ -1,0 +1,227 @@
+{
+  "mask_only": {
+    "overall": {
+      "accuracy": 0.4476831091180867,
+      "macro_f1": 0.4375787635314807,
+      "per_class": {
+        "Alfalfa": {
+          "precision": 0.253217102532171,
+          "recall": 0.5249569707401033,
+          "f1-score": 0.34164099691963035,
+          "support": 1162.0
+        },
+        "Almond": {
+          "precision": 0.5947712418300654,
+          "recall": 0.37142857142857144,
+          "f1-score": 0.457286432160804,
+          "support": 2940.0
+        },
+        "Uncultivated AG": {
+          "precision": 0.5288343558282208,
+          "recall": 0.499613601236476,
+          "f1-score": 0.5138088615140075,
+          "support": 2588.0
+        },
+        "accuracy": 0.4476831091180867,
+        "macro avg": {
+          "precision": 0.4589409000634857,
+          "recall": 0.46533304780171686,
+          "f1-score": 0.4375787635314807,
+          "support": 6690.0
+        },
+        "weighted avg": {
+          "precision": 0.5099385705539926,
+          "recall": 0.4476831091180867,
+          "f1-score": 0.4590652141362669,
+          "support": 6690.0
+        }
+      }
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.4475519347520696,
+      "accuracy_std": 0.017112557465300642,
+      "macro_f1_mean": 0.4367850309372462,
+      "macro_f1_std": 0.015033753139901657
+    }
+  },
+  "size_only": {
+    "overall": {
+      "accuracy": 0.39327354260089686,
+      "macro_f1": 0.39173259005287037,
+      "per_class": {
+        "Alfalfa": {
+          "precision": 0.23679895047556576,
+          "recall": 0.621342512908778,
+          "f1-score": 0.3429114224649727,
+          "support": 1162.0
+        },
+        "Almond": {
+          "precision": 0.5534709193245778,
+          "recall": 0.3010204081632653,
+          "f1-score": 0.38995373430270985,
+          "support": 2940.0
+        },
+        "Uncultivated AG": {
+          "precision": 0.5014691478942214,
+          "recall": 0.3956723338485317,
+          "f1-score": 0.4423326133909287,
+          "support": 2588.0
+        },
+        "accuracy": 0.39327354260089686,
+        "macro avg": {
+          "precision": 0.4305796725647883,
+          "recall": 0.439345084973525,
+          "f1-score": 0.39173259005287037,
+          "support": 6690.0
+        },
+        "weighted avg": {
+          "precision": 0.47835082780524824,
+          "recall": 0.39327354260089686,
+          "f1-score": 0.4020454193138997,
+          "support": 6690.0
+        }
+      }
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.3936306273683249,
+      "accuracy_std": 0.022579545274607007,
+      "macro_f1_mean": 0.3911071165251251,
+      "macro_f1_std": 0.02252253736178697
+    }
+  },
+  "color_summary": {
+    "overall": {
+      "accuracy": 0.6518684603886398,
+      "macro_f1": 0.6272540037057365,
+      "per_class": {
+        "Alfalfa": {
+          "precision": 0.3694817658349328,
+          "recall": 0.6626506024096386,
+          "f1-score": 0.47443006777572394,
+          "support": 1162.0
+        },
+        "Almond": {
+          "precision": 0.7867528271405493,
+          "recall": 0.4969387755102041,
+          "f1-score": 0.6091307066916823,
+          "support": 2940.0
+        },
+        "Uncultivated AG": {
+          "precision": 0.774827209894507,
+          "recall": 0.8230293663060279,
+          "f1-score": 0.7982012366498032,
+          "support": 2588.0
+        },
+        "accuracy": 0.6518684603886398,
+        "macro avg": {
+          "precision": 0.6436872676233297,
+          "recall": 0.6608729147419569,
+          "f1-score": 0.6272540037057365,
+          "support": 6690.0
+        },
+        "weighted avg": {
+          "precision": 0.7096627717339897,
+          "recall": 0.6518684603886398,
+          "f1-score": 0.6588754584272987,
+          "support": 6690.0
+        }
+      }
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.6514926513292429,
+      "accuracy_std": 0.01538256854885029,
+      "macro_f1_mean": 0.6265178156533471,
+      "macro_f1_std": 0.013055490904170079
+    }
+  },
+  "eroded_mask": {
+    "overall": {
+      "accuracy": 0.9022421524663677,
+      "macro_f1": 0.8905776115361288,
+      "per_class": {
+        "Alfalfa": {
+          "precision": 0.8945349952061361,
+          "recall": 0.8029259896729777,
+          "f1-score": 0.8462585034013606,
+          "support": 1162.0
+        },
+        "Almond": {
+          "precision": 0.9490265486725664,
+          "recall": 0.9119047619047619,
+          "f1-score": 0.9300954032957502,
+          "support": 2940.0
+        },
+        "Uncultivated AG": {
+          "precision": 0.8582565556343019,
+          "recall": 0.9358578052550232,
+          "f1-score": 0.8953789279112754,
+          "support": 2588.0
+        },
+        "accuracy": 0.9022421524663677,
+        "macro avg": {
+          "precision": 0.9006060331710014,
+          "recall": 0.8835628522775876,
+          "f1-score": 0.8905776115361288,
+          "support": 6690.0
+        },
+        "weighted avg": {
+          "precision": 0.904447785277795,
+          "recall": 0.9022421524663677,
+          "f1-score": 0.9021036669770205,
+          "support": 6690.0
+        }
+      }
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.9020215357176824,
+      "accuracy_std": 0.009012899166832563,
+      "macro_f1_mean": 0.8903667405102373,
+      "macro_f1_std": 0.0092828436318478
+    }
+  },
+  "full_features": {
+    "overall": {
+      "accuracy": 0.9028400597907325,
+      "macro_f1": 0.8896876201006232,
+      "per_class": {
+        "Alfalfa": {
+          "precision": 0.8933074684772065,
+          "recall": 0.7925989672977625,
+          "f1-score": 0.8399452804377565,
+          "support": 1162.0
+        },
+        "Almond": {
+          "precision": 0.9492957746478873,
+          "recall": 0.9170068027210885,
+          "f1-score": 0.9328719723183391,
+          "support": 2940.0
+        },
+        "Uncultivated AG": {
+          "precision": 0.8595246541326712,
+          "recall": 0.9362442040185471,
+          "f1-score": 0.896245607545774,
+          "support": 2588.0
+        },
+        "accuracy": 0.9028400597907325,
+        "macro avg": {
+          "precision": 0.9007092990859217,
+          "recall": 0.8819499913457993,
+          "f1-score": 0.8896876201006232,
+          "support": 6690.0
+        },
+        "weighted avg": {
+          "precision": 0.904843447044941,
+          "recall": 0.9028400597907325,
+          "f1-score": 0.9025625779989614,
+          "support": 6690.0
+        }
+      }
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.9025868194405297,
+      "accuracy_std": 0.008591618004590263,
+      "macro_f1_mean": 0.8894395226966673,
+      "macro_f1_std": 0.011031670339122404
+    }
+  }
+}
